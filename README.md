@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [1436-destination-city](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1436-destination-city) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1844-replace-all-digits-with-characters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/2390-removing-stars-from-a-string) |
 | [2409-count-days-spent-together](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/2409-count-days-spent-together) |
