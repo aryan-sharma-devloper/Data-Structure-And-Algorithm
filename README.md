@@ -327,4 +327,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Database
+|  |
+| ------- |
+| [0181-employees-earning-more-than-their-managers](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/0181-employees-earning-more-than-their-managers) |
 <!---LeetCode Topics End-->
