@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/0672-bulb-switcher-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1137-n-th-tribonacci-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/0078-subsets) |
+| [0672-bulb-switcher-ii](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Stack
 |  |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/0542-01-matrix) |
+| [0672-bulb-switcher-ii](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/0733-flood-fill) |
 | [1202-smallest-string-with-swaps](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -307,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/0733-flood-fill) |
 | [1202-smallest-string-with-swaps](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
