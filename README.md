@@ -252,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/0300-longest-increasing-subsequence) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Longest Increasing Subsequence
@@ -344,4 +345,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0181-employees-earning-more-than-their-managers](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/0181-employees-earning-more-than-their-managers) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
