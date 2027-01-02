@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1436-destination-city](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1436-destination-city) |
 | [1528-shuffle-string](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1528-shuffle-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1844-replace-all-digits-with-characters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/2390-removing-stars-from-a-string) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0997-find-the-town-judge](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/0997-find-the-town-judge) |
 | [1202-smallest-string-with-swaps](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [1436-destination-city](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1436-destination-city) |
+| [1796-second-largest-digit-in-a-string](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/1796-second-largest-digit-in-a-string) |
 | [2747-count-zero-request-servers](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/2747-count-zero-request-servers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/aryan-sharma-devloper/Data-Structure-And-Algorithm/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
